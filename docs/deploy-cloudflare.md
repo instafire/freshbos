@@ -30,7 +30,7 @@ details.
 
 ## One-click deploy
 
-The [Deploy to Cloudflare](https://deploy.workers.cloudflare.com/?url=https://github.com/wesbos/freshbos)
+The [Deploy to Cloudflare](https://deploy.workers.cloudflare.com/?url=https://github.com/instafire/freshbos)
 button in the README does the first deploy for you: it copies the repository
 into your GitHub account, creates the Durable Object and R2 bucket, asks for
 `SETTINGS_ENCRYPTION_KEY` and `SETUP_TOKEN` (the keys left uncommented in

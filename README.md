@@ -11,7 +11,7 @@ is optional: Freshbos works on its own from an empty database.
 Built with TanStack Start (React, TanStack Router/Query), Vite, Drizzle and
 SQLite on Cloudflare Workers.
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/wesbos/freshbos)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/instafire/freshbos)
 
 ![The Freshbos dashboard: outstanding invoices and a profit and loss chart](docs/screenshots/dashboard.png)
 
@@ -72,7 +72,7 @@ Prerequisites: Node.js 22 or newer (`.nvmrc` pins the version we test with)
 and npm. You don't need a Cloudflare account to run Freshbos locally.
 
 ```sh
-git clone https://github.com/wesbos/freshbos.git
+git clone https://github.com/instafire/freshbos.git
 cd freshbos
 npm ci
 cp .dev.vars.example .dev.vars   # optional: local settings and secrets
@@ -89,7 +89,7 @@ the owner account (see [First-run setup](#first-run-setup)).
 
 ### One click
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/wesbos/freshbos)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/instafire/freshbos)
 
 The button copies this repository into your GitHub account, creates the
 Durable Object and the R2 bucket, then builds and deploys the Worker with
